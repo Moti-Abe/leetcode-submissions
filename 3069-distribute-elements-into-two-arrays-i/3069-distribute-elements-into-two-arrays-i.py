@@ -12,7 +12,6 @@ class Solution:
                 arr1.append(nums[i])
             else:
                 arr2.append(nums[i])
-       
         arr1 = arr1+ arr2
         return arr1
 
