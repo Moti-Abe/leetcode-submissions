@@ -8,6 +8,7 @@ class Solution:
             mx = max(mx, nums[l] + nums[r])
             l += 1
             r -= 1
+            
         return mx
 
 # Synced seamlessly with LeetHub Pro
