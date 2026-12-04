@@ -4,15 +4,26 @@ class Solution:
         n = len(nums1)
         m = len(nums2)
         output = []
-        for id, val in nums1:
-            mp[id] = mp.get(id, 0) + val
+        l, r = 0, 0
+        while l < n and r < m:
+            if nums1[l][0] < nums2[r][0]:
+                mp[nums1[l][0]] = mp.get(nums1[l][0], 0) + nums1[l][1]
+                l +=1   
+            else:
+                mp[nums2[r][0]] = mp.get(nums2[r][0], 0) + nums2[r][1]
+                r += 1
         
-        for id, val in nums2:
-            mp[id] = mp.get(id, 0) + val
+        while l < n:
+            mp[nums1[l][0]] = mp.get(nums1[l][0], 0) + nums1[l][1]
+            l +=1
+        while r < m:
+            mp[nums2[r][0]] = mp.get(nums2[r][0], 0) + nums2[r][1]
+            r += 1  
+        
         
         for key, val in mp.items():
             output.append([key,val])
-        output.sort(key=lambda x: x[0])
+      
         return output
         
 
