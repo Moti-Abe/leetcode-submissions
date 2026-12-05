@@ -4,7 +4,6 @@ class Solution:
         for i in range(len(s)):
             if s[i] == s[n-1-i]:
                 return i
-                
         return -1
 
 # Synced seamlessly with LeetHub Pro
