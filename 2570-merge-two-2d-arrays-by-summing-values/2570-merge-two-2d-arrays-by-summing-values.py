@@ -12,7 +12,6 @@ class Solution:
             else:
                 mp[nums2[r][0]] = mp.get(nums2[r][0], 0) + nums2[r][1]
                 r += 1
-        
         while l < n:
             mp[nums1[l][0]] = mp.get(nums1[l][0], 0) + nums1[l][1]
             l +=1
