@@ -167,6 +167,7 @@
 | [3467-transform-array-by-parity](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3467-transform-array-by-parity) |
 | [3668-restore-finishing-order](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3668-restore-finishing-order) |
 | [3731-find-missing-elements](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3731-find-missing-elements) |
+| [3838-weighted-word-mapping](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3838-weighted-word-mapping) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3925-concatenate-array-with-reverse](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3925-concatenate-array-with-reverse) |
 ## Hash Table
@@ -367,6 +368,7 @@
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3498-reverse-degree-of-a-string) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [3838-weighted-word-mapping](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3838-weighted-word-mapping) |
 | [3925-concatenate-array-with-reverse](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3925-concatenate-array-with-reverse) |
 ## String
 |  |
@@ -429,6 +431,7 @@
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3794-reverse-string-prefix](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3794-reverse-string-prefix) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [3838-weighted-word-mapping](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3838-weighted-word-mapping) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
