@@ -4,7 +4,6 @@ class Solution:
         count = 0
         for num1 in arr1:
             l, r = 0, len(arr2)
-            
             while l < r:
                 mid = (l+r)//2
                 if (num1 - arr2[mid]) > d:
