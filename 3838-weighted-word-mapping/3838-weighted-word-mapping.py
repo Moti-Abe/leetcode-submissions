@@ -7,6 +7,7 @@ class Solution:
             word_sum = 0
             for c in word:
                 word_sum += weights[ord(c) - ord('a')]
+                
             s += mp[word_sum%26]
             
             
