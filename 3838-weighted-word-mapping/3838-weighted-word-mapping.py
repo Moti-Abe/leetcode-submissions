@@ -9,8 +9,7 @@ class Solution:
                 word_sum += weights[ord(c) - ord('a')]
                 
             s += mp[word_sum%26]
-            
-            
+        
         return s
 
         
