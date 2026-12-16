@@ -204,6 +204,7 @@
 | [0523-continuous-subarray-sum](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/0523-continuous-subarray-sum) |
 | [0567-permutation-in-string](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/0567-permutation-in-string) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0771-jewels-and-stones](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/0771-jewels-and-stones) |
 | [0804-unique-morse-code-words](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/0804-unique-morse-code-words) |
 | [0904-fruit-into-baskets](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/0930-binary-subarrays-with-sum) |
@@ -406,6 +407,7 @@
 | [0567-permutation-in-string](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/0567-permutation-in-string) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0680-valid-palindrome-ii](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/0680-valid-palindrome-ii) |
+| [0771-jewels-and-stones](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/0771-jewels-and-stones) |
 | [0804-unique-morse-code-words](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/0804-unique-morse-code-words) |
 | [0848-shifting-letters](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/0848-shifting-letters) |
 | [1002-find-common-characters](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/1002-find-common-characters) |
