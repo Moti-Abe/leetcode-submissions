@@ -4,6 +4,7 @@ class Solution:
         for i in range(len(stones)):
             if stones[i] in jewels:
                 count += 1
+                
         return count
 
 # Synced seamlessly with LeetHub Pro
