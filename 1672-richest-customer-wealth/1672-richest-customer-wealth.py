@@ -3,6 +3,7 @@ class Solution:
         richest = 0
         for i in range(len(accounts)):
             richest = max(richest, sum(accounts[i]))
+            
         return richest
 
 
