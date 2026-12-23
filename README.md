@@ -287,6 +287,7 @@
 | [2469-convert-the-temperature](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/2469-convert-the-temperature) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3222-find-the-winning-player-in-coin-game) |
+| [3280-convert-date-to-binary](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3280-convert-date-to-binary) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3516-find-closest-person](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3516-find-closest-person) |
@@ -442,6 +443,7 @@
 | [2942-find-words-containing-character](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3110-score-of-a-string) |
 | [3174-clear-digits](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3174-clear-digits) |
+| [3280-convert-date-to-binary](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3280-convert-date-to-binary) |
 | [3498-reverse-degree-of-a-string](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3498-reverse-degree-of-a-string) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3760-maximum-substrings-with-distinct-start) |
