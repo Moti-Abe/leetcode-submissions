@@ -6,6 +6,7 @@ class Solution:
         for i in range(len(arr)):
             binary_str = f"{int(arr[i]):b}"
             res.append(binary_str)
+            
         return "-".join(res)
 
 # Synced seamlessly with LeetHub Pro
