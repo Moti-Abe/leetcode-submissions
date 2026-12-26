@@ -432,6 +432,7 @@
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1768-merge-strings-alternately](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/1768-merge-strings-alternately) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
+| [1844-replace-all-digits-with-characters](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/1844-replace-all-digits-with-characters) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/2108-find-first-palindromic-string-in-the-array) |
