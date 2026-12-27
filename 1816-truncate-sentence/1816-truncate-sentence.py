@@ -4,6 +4,7 @@ class Solution:
         res = []
         for i in range(k):
             res.append(s[i])
+            
         return " ".join(res)
 
 # Synced seamlessly with LeetHub Pro
