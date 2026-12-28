@@ -244,6 +244,7 @@
 | [3238-find-the-number-of-winning-players](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3238-find-the-number-of-winning-players) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3668-restore-finishing-order](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3668-restore-finishing-order) |
 | [3731-find-missing-elements](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3731-find-missing-elements) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3760-maximum-substrings-with-distinct-start) |
@@ -358,6 +359,7 @@
 | [2974-minimum-number-game](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/2974-minimum-number-game) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3467-transform-array-by-parity](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3467-transform-array-by-parity) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3731-find-missing-elements) |
 ## Simulation
 |  |
@@ -457,6 +459,7 @@
 | [3280-convert-date-to-binary](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3280-convert-date-to-binary) |
 | [3498-reverse-degree-of-a-string](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3498-reverse-degree-of-a-string) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3794-reverse-string-prefix](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3794-reverse-string-prefix) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
@@ -537,6 +540,7 @@
 | [3238-find-the-number-of-winning-players](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3238-find-the-number-of-winning-players) |
 | [3467-transform-array-by-parity](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3467-transform-array-by-parity) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -702,6 +706,7 @@
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Moti-Abe/Big-Tech-Interview-Prep/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
